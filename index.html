@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MBX FOUNDRY 0.1.19 – Download</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 32px 18px;
+    font: 15px/1.55 -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; color: #e8edf4;
+    background: radial-gradient(900px 500px at 15% -10%, rgba(61,139,255,.18), transparent 60%),
+      linear-gradient(180deg, #06080c, #040609); }
+  main { width: min(720px, 100%); padding: 40px; border-radius: 18px; border: 1px solid rgba(148,166,194,.16);
+    background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.01));
+    box-shadow: 0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.05); }
+  .brand { font-size: 13px; letter-spacing: .28em; color: #9aa5b3; text-transform: uppercase; }
+  h1 { margin: 6px 0 4px; font-size: 38px; letter-spacing: .04em;
+    background: linear-gradient(180deg, #fff 0%, #d5dbe3 55%, #9aa5b3 100%); -webkit-background-clip: text;
+    background-clip: text; color: transparent; }
+  .meta { color: #a3aebd; }
+  .warn { color: #ffd38a; border: 1px solid rgba(255,190,90,.35); background: rgba(255,170,40,.08);
+    padding: 10px 14px; border-radius: 10px; }
+  .pill { display: inline-block; margin-left: 6px; padding: 1px 10px; border-radius: 999px; font: 13px ui-monospace, Menlo, monospace;
+    border: 1px solid rgba(150,196,255,.4); background: rgba(61,139,255,.16); color: #d6e6ff; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px; }
+  .btn { padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; color: #e8edf4;
+    border: 1px solid rgba(160,178,206,.28); background: rgba(255,255,255,.04); }
+  .btn.primary { border-color: rgba(143,191,255,.7); background: linear-gradient(180deg, #4d97ff, #1f6fe6);
+    box-shadow: 0 0 0 1px rgba(61,139,255,.4), 0 10px 30px rgba(61,139,255,.35); }
+  .btn:hover { filter: brightness(1.08); }
+  a { color: #8fbfff; }
+  h2 { margin: 30px 0 8px; font-size: 15px; color: #cfd6df; }
+  .notes { white-space: pre-wrap; color: #a3aebd; margin: 0; }
+  code { font: 13px ui-monospace, Menlo, monospace; background: rgba(0,0,0,.35); padding: 2px 6px; border-radius: 6px; }
+  details { margin-top: 24px; color: #a3aebd; }
+  pre { overflow-x: auto; font: 12px ui-monospace, Menlo, monospace; background: rgba(0,0,0,.35); padding: 12px; border-radius: 8px; }
+  footer { margin-top: 30px; color: #6b7685; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">MEGABRAINX Technologies</div>
+  <h1>MBX FOUNDRY</h1>
+  <div class="meta">Version<span class="pill">0.1.19</span> · released 2026-12-06 · channel stable</div>
+  
+  <div class="buttons">
+        <a class="btn primary" href="MBX-FOUNDRY_0.1.19_macos-universal.dmg">Download for macOS (Apple Silicon and Intel)</a>
+  </div>
+  <h2>Install</h2>
+  <p class="meta">macOS: open the .dmg and drag MBX FOUNDRY to Applications. This build is not notarized by Apple – before the first start run once in Terminal: <code>xattr -dr com.apple.quarantine "/Applications/MBX FOUNDRY.app"</code></p>
+  <p class="meta">Installed apps update themselves: a bar in the app offers each new version. Every update is signed and verified before it is installed.</p>
+  <h2>What's new</h2>
+  <p class="notes">Oprava sestavení na macOS: kolize názvů chipWindowSync.ts a ChipWindowSync.tsx
+
+Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
+
+Claude-Session: https://claude.ai/code/session_01XBwnBUTGchf2jRK5LRJYqv
+
+macOS: not notarized (ad-hoc signature) – see the install note on the download page.
+Every in-app update is verified with the MBX FOUNDRY update signature before it is installed.</p>
+  <h2>Previous version</h2>
+  <p class="meta">Version <span class="pill">0.1.17</span> · released 2026-12-06 · <a href="MBX-FOUNDRY_0.1.17_macos-universal.dmg">macOS (Apple Silicon and Intel)</a>. Installed apps can go back to it in Settings → Updates.</p>
+  <details><summary>SHA-256 checksums</summary><pre>a5c0396172300bccee6f9c3948475e1b1003eed21357170ece24747e3408254e  MBX-FOUNDRY_0.1.19_macos-universal.app.tar.gz
+9f6330bd7c18dfeb21a36d1d86aa68146e0012800cc14a59a0e4a074d9a2f6a7  MBX-FOUNDRY_0.1.19_macos-universal.dmg</pre></details>
+  <footer>© MEGABRAINX Technologies</footer>
+</main>
+</body>
+</html>

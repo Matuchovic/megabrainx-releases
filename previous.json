@@ -1,0 +1,24 @@
+{
+  "version": "0.1.17",
+  "notes": "Čas instalace bez „60 s“, záznam první úspěšné instalace na Macu\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01XBwnBUTGchf2jRK5LRJYqv\n\nmacOS: not notarized (ad-hoc signature) – see the install note on the download page.\nEvery in-app update is verified with the MBX FOUNDRY update signature before it is installed.",
+  "pub_date": "2026-12-06T03:31:25.036Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd01kZGtiMjYyOExScThkNXZDRXhQSzZ4WnNoZld4R2xCVXVoMkxYL1VJVjEwTmoxNHZyd1ZVWUEzZEFIKzdQeW9JeFVueXFnT00xcFQ4ekF0a21Zb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3ODU5CWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNwpYRWpNN0pSM01SV0JKVjZUSnZ5YVVyQk9oVXVTdW9YbjNrTkJTK1JSV0VxWnRpVlExSjRiV2dvRFZNeE5oU0JpQjN5aDVzYVZWRHN5cnZHaUduakpDQT09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.17_macos-universal.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd01kZGtiMjYyOExScThkNXZDRXhQSzZ4WnNoZld4R2xCVXVoMkxYL1VJVjEwTmoxNHZyd1ZVWUEzZEFIKzdQeW9JeFVueXFnT00xcFQ4ekF0a21Zb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3ODU5CWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNwpYRWpNN0pSM01SV0JKVjZUSnZ5YVVyQk9oVXVTdW9YbjNrTkJTK1JSV0VxWnRpVlExSjRiV2dvRFZNeE5oU0JpQjN5aDVzYVZWRHN5cnZHaUduakpDQT09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.17_macos-universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd01kZGtiMjYyOExScThkNXZDRXhQSzZ4WnNoZld4R2xCVXVoMkxYL1VJVjEwTmoxNHZyd1ZVWUEzZEFIKzdQeW9JeFVueXFnT00xcFQ4ekF0a21Zb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3ODU5CWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNwpYRWpNN0pSM01SV0JKVjZUSnZ5YVVyQk9oVXVTdW9YbjNrTkJTK1JSV0VxWnRpVlExSjRiV2dvRFZNeE5oU0JpQjN5aDVzYVZWRHN5cnZHaUduakpDQT09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.17_macos-universal.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd01kZGtiMjYyOExScThkNXZDRXhQSzZ4WnNoZld4R2xCVXVoMkxYL1VJVjEwTmoxNHZyd1ZVWUEzZEFIKzdQeW9JeFVueXFnT00xcFQ4ekF0a21Zb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3ODU5CWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xNwpYRWpNN0pSM01SV0JKVjZUSnZ5YVVyQk9oVXVTdW9YbjNrTkJTK1JSV0VxWnRpVlExSjRiV2dvRFZNeE5oU0JpQjN5aDVzYVZWRHN5cnZHaUduakpDQT09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.17_macos-universal.app.tar.gz"
+    }
+  },
+  "withdrawn": []
+}

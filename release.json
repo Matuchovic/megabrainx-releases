@@ -1,0 +1,31 @@
+{
+  "version": "0.1.19",
+  "channel": "stable",
+  "date": "2026-12-06T06:24:14.937Z",
+  "commit": "cc9c5489f6ae5b931990ba2faa0af7ed461b99ee",
+  "notes": "Oprava sestavení na macOS: kolize názvů chipWindowSync.ts a ChipWindowSync.tsx\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\nClaude-Session: https://claude.ai/code/session_01XBwnBUTGchf2jRK5LRJYqv\n\nmacOS: not notarized (ad-hoc signature) – see the install note on the download page.\nEvery in-app update is verified with the MBX FOUNDRY update signature before it is installed.",
+  "signing": {
+    "macos": "adhoc"
+  },
+  "installers": [
+    {
+      "name": "MBX-FOUNDRY_0.1.19_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)"
+    }
+  ],
+  "files": [
+    {
+      "name": "MBX-FOUNDRY_0.1.19_macos-universal.app.tar.gz",
+      "label": null,
+      "size": 11462518,
+      "sha256": "a5c0396172300bccee6f9c3948475e1b1003eed21357170ece24747e3408254e"
+    },
+    {
+      "name": "MBX-FOUNDRY_0.1.19_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)",
+      "size": 12846176,
+      "sha256": "9f6330bd7c18dfeb21a36d1d86aa68146e0012800cc14a59a0e4a074d9a2f6a7"
+    }
+  ],
+  "withdrawn": []
+}

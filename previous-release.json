@@ -1,0 +1,31 @@
+{
+  "version": "0.1.17",
+  "channel": "stable",
+  "date": "2026-12-06T03:31:25.036Z",
+  "commit": "ee59d051400d997240fefe3a75dee42771d1d629",
+  "notes": "Čas instalace bez „60 s“, záznam první úspěšné instalace na Macu\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01XBwnBUTGchf2jRK5LRJYqv\n\nmacOS: not notarized (ad-hoc signature) – see the install note on the download page.\nEvery in-app update is verified with the MBX FOUNDRY update signature before it is installed.",
+  "signing": {
+    "macos": "adhoc"
+  },
+  "installers": [
+    {
+      "name": "MBX-FOUNDRY_0.1.17_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)"
+    }
+  ],
+  "files": [
+    {
+      "name": "MBX-FOUNDRY_0.1.17_macos-universal.app.tar.gz",
+      "label": null,
+      "size": 11381562,
+      "sha256": "fd8f76b4d15750d81f37b55d98a50f3de0831db81e4d59a049dd72f96703b205"
+    },
+    {
+      "name": "MBX-FOUNDRY_0.1.17_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)",
+      "size": 12785774,
+      "sha256": "7bbe87985635bea44a04cc162473c87ae9283ceace8969bb3898a38809f172f1"
+    }
+  ],
+  "withdrawn": []
+}
