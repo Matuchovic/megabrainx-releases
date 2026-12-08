@@ -1,0 +1,23 @@
+{
+  "version": "0.1.26",
+  "notes": "feat: project transfers by account ID, project deletion, 3D model library and header redesign\n\nProjects\n- Assign every account a permanent public ID (MBX-XXXX-XXXX, Crockford base32); existing accounts backfilled.\n- Send a snapshot of any project to another account by ID; recipients accept or decline, senders can withdraw. Enforced by RLS and SECURITY DEFINER functions with rate limits and size caps.\n- Owner-only project deletion: cloud (cascading), local folders (system Trash), browser session.\n- Received and sent transfers on the Projects page; live inbox count in the sidebar.\n\n3D prototypes\n- Large landscape viewport; the 3D engine is code-split and starts only when a model is opened.\n- Persistent model library (IndexedDB) with SHA-256 deduplication, rename, delete and remembered material.\n- Software-rasterised thumbnails; G-code previews from the toolpath.\n- Fix a render loop that scheduled an extra frame per frame; adaptive resolution, on-demand shadow updates.\n\nShell\n- Header navigation as slanted glass tabs on a lit rail with responsive compaction.\n- Sidebar aligned with the reference layout; new-project action in the command palette.\n\nDatabase\n- Additive migration 20261208125820_account_ids_project_transfers (applied).\n\nTests\n- db-tests 320, workbench 212, api-client 85, Playwright 9/9, cargo test 45, clippy clean.\n\nmacOS: not notarized (ad-hoc signature) – see the install note on the download page.\nEvery in-app update is verified with the MBX FOUNDRY update signature before it is installed.",
+  "pub_date": "2026-12-08T14:25:46.470Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd0FMSlhaeWZ5Q2laNjIxbXJsV2Y1SWFRb2M0S25ybnhPR0lpU3VFRXFDOSsrak9KeGdXSXJDMyttNC8vb1hNZTE5QUVJdTRFSXd4UnZ2TmRuWTM1aEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM5ODEyCWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yNgo2NkRNbGRQSFZlblJYVUZLZUtKbklwajUwQVVoUFUvS1FCMzlJNllHajZmMHRxTjkvZ1UxNXhhcjNuSWRlSVFHOHB3Z0RyWEhad3NOaGp5bWhEVU5BZz09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.26_macos-universal.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd0FMSlhaeWZ5Q2laNjIxbXJsV2Y1SWFRb2M0S25ybnhPR0lpU3VFRXFDOSsrak9KeGdXSXJDMyttNC8vb1hNZTE5QUVJdTRFSXd4UnZ2TmRuWTM1aEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM5ODEyCWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yNgo2NkRNbGRQSFZlblJYVUZLZUtKbklwajUwQVVoUFUvS1FCMzlJNllHajZmMHRxTjkvZ1UxNXhhcjNuSWRlSVFHOHB3Z0RyWEhad3NOaGp5bWhEVU5BZz09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.26_macos-universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd0FMSlhaeWZ5Q2laNjIxbXJsV2Y1SWFRb2M0S25ybnhPR0lpU3VFRXFDOSsrak9KeGdXSXJDMyttNC8vb1hNZTE5QUVJdTRFSXd4UnZ2TmRuWTM1aEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM5ODEyCWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yNgo2NkRNbGRQSFZlblJYVUZLZUtKbklwajUwQVVoUFUvS1FCMzlJNllHajZmMHRxTjkvZ1UxNXhhcjNuSWRlSVFHOHB3Z0RyWEhad3NOaGp5bWhEVU5BZz09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.26_macos-universal.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmRLSEE1ZERHd0FMSlhaeWZ5Q2laNjIxbXJsV2Y1SWFRb2M0S25ybnhPR0lpU3VFRXFDOSsrak9KeGdXSXJDMyttNC8vb1hNZTE5QUVJdTRFSXd4UnZ2TmRuWTM1aEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM5ODEyCWZpbGU6TUJYIEZPVU5EUlkuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yNgo2NkRNbGRQSFZlblJYVUZLZUtKbklwajUwQVVoUFUvS1FCMzlJNllHajZmMHRxTjkvZ1UxNXhhcjNuSWRlSVFHOHB3Z0RyWEhad3NOaGp5bWhEVU5BZz09Cg==",
+      "url": "https://matuchovic.github.io/megabrainx-releases/MBX-FOUNDRY_0.1.26_macos-universal.app.tar.gz"
+    }
+  }
+}

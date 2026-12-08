@@ -1,0 +1,31 @@
+{
+  "version": "0.1.25",
+  "channel": "stable",
+  "date": "2026-12-08T12:19:54.265Z",
+  "commit": "8a813d162dfdc0a1766b16754ec11d89b8e3915b",
+  "notes": "feat(workbench): glass UI, 3D prototyping with USB print host, automation\n\n- Redesign the shell: two-row header with search (Ctrl/Cmd+K), Automation view and AI guide; glass sidebar with project card and step status; status bar chips with live system load on desktop\n- Add 3D Prototypes: MBX CORE ONE enclosure parts, built-in test prints (20 mm calibration cube, Raspberry Pi 5 boss test), STL and G-code import, toolpath preview with live print progress\n- Add a USB print host for Marlin printers (Creality Ender 5 Pro): line numbers, checksums, resend, temperature polling, pause/resume/cancel, build-volume and temperature limits; keep the computer awake while printing; no update restart during a print\n- Add a PrusaSlicer bridge with per-material Ender 5 Pro profiles and saving G-code to the SD card\n- Add automation rules (simulate on save, synthesize after a passing simulation) and the MBX AI Copilot status card\n- Tests: 1,222 TypeScript, 28 script and 44 Rust tests; Playwright 9/9\n\nmacOS: not notarized (ad-hoc signature) – see the install note on the download page.\nEvery in-app update is verified with the MBX FOUNDRY update signature before it is installed.",
+  "signing": {
+    "macos": "adhoc"
+  },
+  "installers": [
+    {
+      "name": "MBX-FOUNDRY_0.1.25_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)"
+    }
+  ],
+  "files": [
+    {
+      "name": "MBX-FOUNDRY_0.1.25_macos-universal.app.tar.gz",
+      "label": null,
+      "size": 14206276,
+      "sha256": "53eef290dc371523dd9ba841c86f0f6e2e33159293c06efd916e40416856bec8"
+    },
+    {
+      "name": "MBX-FOUNDRY_0.1.25_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)",
+      "size": 15581037,
+      "sha256": "8410ecc211df8ffbcea41b2285bb1100e65538ad3386bd971192f0e28bf7d193"
+    }
+  ],
+  "withdrawn": []
+}

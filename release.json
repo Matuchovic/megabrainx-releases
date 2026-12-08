@@ -1,0 +1,31 @@
+{
+  "version": "0.1.26",
+  "channel": "stable",
+  "date": "2026-12-08T14:25:46.470Z",
+  "commit": "8b192cdbe4bceb760a97f7636ed8827e405986b9",
+  "notes": "feat: project transfers by account ID, project deletion, 3D model library and header redesign\n\nProjects\n- Assign every account a permanent public ID (MBX-XXXX-XXXX, Crockford base32); existing accounts backfilled.\n- Send a snapshot of any project to another account by ID; recipients accept or decline, senders can withdraw. Enforced by RLS and SECURITY DEFINER functions with rate limits and size caps.\n- Owner-only project deletion: cloud (cascading), local folders (system Trash), browser session.\n- Received and sent transfers on the Projects page; live inbox count in the sidebar.\n\n3D prototypes\n- Large landscape viewport; the 3D engine is code-split and starts only when a model is opened.\n- Persistent model library (IndexedDB) with SHA-256 deduplication, rename, delete and remembered material.\n- Software-rasterised thumbnails; G-code previews from the toolpath.\n- Fix a render loop that scheduled an extra frame per frame; adaptive resolution, on-demand shadow updates.\n\nShell\n- Header navigation as slanted glass tabs on a lit rail with responsive compaction.\n- Sidebar aligned with the reference layout; new-project action in the command palette.\n\nDatabase\n- Additive migration 20261208125820_account_ids_project_transfers (applied).\n\nTests\n- db-tests 320, workbench 212, api-client 85, Playwright 9/9, cargo test 45, clippy clean.\n\nmacOS: not notarized (ad-hoc signature) – see the install note on the download page.\nEvery in-app update is verified with the MBX FOUNDRY update signature before it is installed.",
+  "signing": {
+    "macos": "adhoc"
+  },
+  "installers": [
+    {
+      "name": "MBX-FOUNDRY_0.1.26_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)"
+    }
+  ],
+  "files": [
+    {
+      "name": "MBX-FOUNDRY_0.1.26_macos-universal.app.tar.gz",
+      "label": null,
+      "size": 14175171,
+      "sha256": "2df23f78a5e1578c448cbf07f2d91321b070749df523200d2f80a3bd9617b11a"
+    },
+    {
+      "name": "MBX-FOUNDRY_0.1.26_macos-universal.dmg",
+      "label": "macOS (Apple Silicon and Intel)",
+      "size": 15555039,
+      "sha256": "5a31fd7563815c06310cf52dafc9b15fd1ad2501e1774fe82f327ad5395c0edf"
+    }
+  ],
+  "withdrawn": []
+}
